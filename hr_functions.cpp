@@ -46,7 +46,7 @@ void trainingDevelopment(vector<Employee> &employees) {
     cout << "Not found.\n";
 }
 
-// --- UPDATED SALARY FUNCTION ---
+
 void compensationBenefits(vector<Employee> &employees) {
     int id;
     cout << "\n[4] PAYROLL PROCESSING\nID: ";
@@ -59,22 +59,22 @@ void compensationBenefits(vector<Employee> &employees) {
             double otRate = 15.00; // RM15 per hour
             double epfRate = 0.11; // 11%
 
-            // 1. Inputs
+           
             cout << "Enter Basic Salary (RM): ";
             cin >> basicSalary;
             cout << "Enter Overtime Hours: ";
             cin >> otHours;
 
-            // 2. Calculation
+           
             double otPay = otHours * otRate;
             double gross = basicSalary + otPay;
             double epfDeduction = gross * epfRate;
             double netSalary = gross - epfDeduction;
 
-            // 3. Update Record
-            e.salary = gross; // We save the gross salary to their file
+            
+            e.salary = gross; 
 
-            // 4. Print Slip
+           
             cout << "\n--- SALARY SLIP FOR " << e.name << " ---" << endl;
             cout << "Basic : RM " << basicSalary << endl;
             cout << "OT Pay: RM " << otPay << " (" << otHours << " hrs)" << endl;
